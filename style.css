@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #1f1b16;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Courier New", monospace;
+}
+
+.game-wrap {
+  text-align: center;
+  color: #fff0bd;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 32px;
+  color: #ffb347;
+  text-shadow: 3px 3px #5b3418;
+}
+
+canvas {
+  width: 960px;
+  height: 540px;
+  image-rendering: pixelated;
+  border: 8px solid #6b3f1d;
+  background: #000;
+  box-shadow: 0 0 0 6px #f3c56f, 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.controls {
+  margin-top: 14px;
+}
+
+button {
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 10px 20px;
+  color: #fff0bd;
+  background: #ff7a00;
+  border: 4px solid #6b3f1d;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff9b2f;
+}
+
+p {
+  margin: 10px 0 0;
+  font-size: 16px;
+}
